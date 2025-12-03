@@ -1,0 +1,35 @@
+Package: FinalProject
+Type: Package
+Title: Multiple Imputation Then Deletion (MID) for Missing Outcome Data
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jane", "Doe",
+      email = "jane@example.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Implements the Multiple Imputation then Deletion (MID) workflow
+    for regression models with missing outcome values. The package provides
+    five core functions, including mid_impute(), mid_delete(), mid_fit(), mid_pool(),
+    and mid_plot(). These functions allow users to (1) run multiple
+    imputation using the mice package, (2) remove rows with outcome values
+    that were imputed, (3) fit models across MID-completed datasets,
+    (4) pool estimates using Rubin's rules, and (5) visualize and compare
+    complete-case, standard MI, and MID results. This package wraps the
+    entire MID workflow into a simplified and reproducible toolkit.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    mice,
+    ggplot2,
+    stats,
+    dplyr,
+    tibble
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3

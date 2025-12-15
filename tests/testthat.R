@@ -7,6 +7,5 @@
 # * https://testthat.r-lib.org/articles/special-files.html
 
 library(testthat)
-library(FinalProject)
-
-test_check("FinalProject")
+library(midTools)
+test_check("midTools")

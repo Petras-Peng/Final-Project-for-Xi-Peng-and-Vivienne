@@ -1,11 +1,11 @@
-Package: FinalProject
+Package: midTools
 Type: Package
 Title: Multiple Imputation Then Deletion (MID) for Missing Outcome Data
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Petras", "Vivienne",
+      email = "petras.peng@mail.utoronto.ca",
       role = c("aut", "cre")
     )
   )
